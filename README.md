@@ -106,7 +106,7 @@ A versão oficial mais recente está disponível na aba **[Releases](https://git
     <img src="assets/mark-dark.png" alt="Monogatari" height="48" />
   </picture>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/zenite-logo.png" alt="Zênite Software" height="38" />
+  <img src="assets/zenite-icon.png" alt="Zênite Software" height="44" />
 </p>
 
 **Desenvolvido por:** cafx  
