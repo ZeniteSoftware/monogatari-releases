@@ -44,19 +44,18 @@ A versão oficial mais recente está disponível na aba **[Releases](https://git
 
 ### Mobile
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <img src="assets/mobile-library.png" alt="Monogatari Mobile — Calendário e Biblioteca" width="260" /><br />
-        <sub>Calendário, streaks e estante de manuscritos</sub>
-      </td>
-      <td align="center" width="50%">
-        <img src="assets/mobile-settings.png" alt="Monogatari Mobile — Configurações e Créditos" width="260" /><br />
-        <sub>Configurações, tema e créditos</sub>
-      </td>
-    </tr>
-  </table>
+<table>
+  <tr>
+    <td align="center"><img src="assets/mobile-home.png" alt="Tela inicial Mobile" width="240" /></td>
+    <td align="center"><img src="assets/mobile-library.png" alt="Calendário e Biblioteca Mobile" width="240" /></td>
+    <td align="center"><img src="assets/mobile-settings.png" alt="Configurações Mobile v0.1.14" width="240" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Tela inicial e marca d’água</sub></td>
+    <td align="center"><sub>Calendário, metas e estante</sub></td>
+    <td align="center"><sub>Configurações, créditos e apoio</sub></td>
+  </tr>
+</table>
 </div>
 
 ---
