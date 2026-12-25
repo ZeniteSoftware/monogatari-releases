@@ -105,7 +105,7 @@ A versão oficial mais recente está disponível na aba **[Releases](https://git
     <source media="(prefers-color-scheme: light)" srcset="assets/mark-light.png" />
     <img src="assets/mark-dark.png" alt="Monogatari" height="48" />
   </picture>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;<img src="assets/divider.svg" alt="" height="36" />&nbsp;&nbsp;&nbsp;
   <img src="assets/zenite-icon.png" alt="Zênite Software" height="44" />
 </p>
 
