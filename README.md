@@ -77,10 +77,6 @@ A versão oficial mais recente está disponível na aba **[Releases](https://git
 
 ## Identidade Visual
 
-<div align="center">
-  <img src="assets/brand-sheet.jpg" alt="Prancha de Identidade Visual Monogatari" width="88%" />
-</div>
-
 | Token | Cor | Uso |
 | :--- | :--- | :--- |
 | **Ink** | `#17191F` | Fundo principal (tema escuro) |
