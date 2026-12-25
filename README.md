@@ -8,7 +8,7 @@
 
 *“Um espaço onde histórias ganham vida.”*
 
-![Versão](https://img.shields.io/badge/versão-0.1.11-B59A79?style=flat-square&labelColor=17191F)
+![Versão](https://img.shields.io/badge/versão-0.1.12-B59A79?style=flat-square&labelColor=17191F)
 ![Windows](https://img.shields.io/badge/Windows-.exe_(NSIS)-8296A9?style=flat-square&labelColor=17191F)
 ![Android](https://img.shields.io/badge/Android-.apk-8296A9?style=flat-square&labelColor=17191F)
 ![Offline](https://img.shields.io/badge/Offline--first-100%25-B59A79?style=flat-square&labelColor=17191F)
@@ -111,6 +111,8 @@ A versão oficial mais recente está disponível na aba **[Releases](https://git
 
 **Desenvolvido por:** cafx  
 **Publicado por:** Zênite Software
+
+[☕ Apoiar o desenvolvedor (cafx)](https://buymeacoffee.com/cafx)
 
 </div>
 
