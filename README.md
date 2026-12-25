@@ -99,11 +99,15 @@ A versão oficial mais recente está disponível na aba **[Releases](https://git
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/mark-light.png" />
-  <img src="assets/mark-dark.png" alt="Monogatari" width="64" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/mark-light.png" />
+    <img src="assets/mark-dark.png" alt="Monogatari" height="48" />
+  </picture>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/zenite-logo.png" alt="Zênite Software" height="38" />
+</p>
 
 **Desenvolvido por:** cafx  
 **Publicado por:** Zênite Software
