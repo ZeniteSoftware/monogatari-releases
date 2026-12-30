@@ -34,12 +34,12 @@ A versão oficial mais recente está disponível na aba **[Releases](https://git
 
 ### Verificação de Segurança (`v0.1.15`)
 
-Todos os instaladores oficiais podem ser conferidos pelo **SHA-256** e no **VirusTotal**:
+Todos os instaladores oficiais podem ser conferidos pelo **SHA-256**, **VirusTotal** e **Sophos Intelix**:
 
-| Plataforma | SHA-256 | VirusTotal |
+| Plataforma | SHA-256 | Relatórios |
 | :--- | :--- | :--- |
-| **Android (`.apk`)** | `07fb0d2dc7b221980e770f705f4657427326f816bf8800043df1ae4870f321b5` | [Consultar hash](https://www.virustotal.com/gui/file/07fb0d2dc7b221980e770f705f4657427326f816bf8800043df1ae4870f321b5/detection) |
-| **Windows (`.exe`)** | `e78e7c9e4cd144325cbfd671793dbc506dd9c6a6321baf69488bf250efac7109` | [Ver relatório (61/62 limpos)](https://www.virustotal.com/gui/file/e78e7c9e4cd144325cbfd671793dbc506dd9c6a6321baf69488bf250efac7109/detection) |
+| **Android (`.apk`)** | `07fb0d2dc7b221980e770f705f4657427326f816bf8800043df1ae4870f321b5` | [VirusTotal](https://www.virustotal.com/gui/file/07fb0d2dc7b221980e770f705f4657427326f816bf8800043df1ae4870f321b5/detection) |
+| **Windows (`.exe`)** | `e78e7c9e4cd144325cbfd671793dbc506dd9c6a6321baf69488bf250efac7109` | [VirusTotal (61/62 limpos)](https://www.virustotal.com/gui/file/e78e7c9e4cd144325cbfd671793dbc506dd9c6a6321baf69488bf250efac7109/detection) · [Intelix Dinâmico](https://intelix.sophos.com/report/d2d63990af3a46e5aa72afb746cf201d/dynamic/file) · [Estático](https://intelix.sophos.com/report/d2d63990af3a46e5aa72afb746cf201d/static/file) |
 
 > **Nota de transparência (Windows):** após migrar para HTTP nativo em Rust na **0.1.15**, o **Microsoft Defender passou a aprovar o arquivo (limpo)**. Por ser um instalador Tauri/NSIS ainda **sem assinatura digital (Code Signing)**, apenas um alerta genérico de *Machine Learning* pode aparecer (**1/62 — Sophos: Generic ML PUA**).
 >
