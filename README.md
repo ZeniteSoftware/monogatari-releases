@@ -8,7 +8,7 @@
 
 *“Um espaço onde histórias ganham vida.”*
 
-![Versão](https://img.shields.io/badge/versão-0.1.15-B59A79?style=flat-square&labelColor=17191F)
+![Versão](https://img.shields.io/badge/versão-0.1.16-B59A79?style=flat-square&labelColor=17191F)
 ![Windows](https://img.shields.io/badge/Windows-.exe_(NSIS)-8296A9?style=flat-square&labelColor=17191F)
 ![Android](https://img.shields.io/badge/Android-.apk-8296A9?style=flat-square&labelColor=17191F)
 ![Offline](https://img.shields.io/badge/Offline--first-100%25-B59A79?style=flat-square&labelColor=17191F)
@@ -32,16 +32,16 @@ A versão oficial mais recente está disponível na aba **[Releases](https://git
 | **Windows (x64)** | `Monogatari-Setup.exe` | Instalador NSIS em PT-BR (`currentUser`), com atualização automática |
 | **Android** | `Monogatari-Android.apk` | APK assinado offline-first, barra inferior acima do teclado e atualização automática |
 
-### Verificação de Segurança (`v0.1.15`)
+### Verificação de Segurança (`v0.1.16`)
 
-Todos os instaladores oficiais podem ser conferidos pelo **SHA-256**, **VirusTotal** e **Sophos Intelix**:
+Todos os instaladores oficiais podem ser conferidos pelo **SHA-256** e no **VirusTotal**:
 
 | Plataforma | SHA-256 | Relatórios |
 | :--- | :--- | :--- |
-| **Android (`.apk`)** | `07fb0d2dc7b221980e770f705f4657427326f816bf8800043df1ae4870f321b5` | [VirusTotal](https://www.virustotal.com/gui/file/07fb0d2dc7b221980e770f705f4657427326f816bf8800043df1ae4870f321b5/detection) |
-| **Windows (`.exe`)** | `e78e7c9e4cd144325cbfd671793dbc506dd9c6a6321baf69488bf250efac7109` | [VirusTotal (61/62 limpos)](https://www.virustotal.com/gui/file/e78e7c9e4cd144325cbfd671793dbc506dd9c6a6321baf69488bf250efac7109/detection) · [Intelix Dinâmico](https://intelix.sophos.com/report/d2d63990af3a46e5aa72afb746cf201d/dynamic/file) · [Estático](https://intelix.sophos.com/report/d2d63990af3a46e5aa72afb746cf201d/static/file) |
+| **Android (`.apk`)** | `ea144451922723002409aa71c3d6658a95380171b2e2eee4281b115db1ea5b15` | [VirusTotal](https://www.virustotal.com/gui/file/ea144451922723002409aa71c3d6658a95380171b2e2eee4281b115db1ea5b15/detection) |
+| **Windows (`.exe`)** | `6eece8d5e89e5d39edc285af25e954b82b55b3abb2a2c161f81066f4fa96bfcb` | [VirusTotal](https://www.virustotal.com/gui/file/6eece8d5e89e5d39edc285af25e954b82b55b3abb2a2c161f81066f4fa96bfcb/detection) |
 
-> **Nota de transparência (Windows):** após migrar para HTTP nativo em Rust na **0.1.15**, o **Microsoft Defender passou a aprovar o arquivo (limpo)**. Por ser um instalador Tauri/NSIS ainda **sem assinatura digital (Code Signing)**, apenas um alerta genérico de *Machine Learning* pode aparecer (**1/62 — Sophos: Generic ML PUA**).
+> **Nota de transparência (Windows):** após migrar para HTTP nativo em Rust na 0.1.15, o **Microsoft Defender passou a aprovar o arquivo**. Por ser um instalador Tauri/NSIS ainda **sem assinatura digital (Code Signing)**, algum motor de heurística de *Machine Learning* pode exibir alerta genérico isolado.
 >
 > **Nota de transparência (Android):** por usar atualização automática fora da Google Play (`REQUEST_INSTALL_PACKAGES`) com assinatura própria, o Play Protect pode exibir aviso preventivo até a conclusão da análise enviada ao Google.
 
