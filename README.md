@@ -8,7 +8,7 @@
 
 *“Um espaço onde histórias ganham vida.”*
 
-![Versão](https://img.shields.io/badge/versão-0.1.14-B59A79?style=flat-square&labelColor=17191F)
+![Versão](https://img.shields.io/badge/versão-0.1.15-B59A79?style=flat-square&labelColor=17191F)
 ![Windows](https://img.shields.io/badge/Windows-.exe_(NSIS)-8296A9?style=flat-square&labelColor=17191F)
 ![Android](https://img.shields.io/badge/Android-.apk-8296A9?style=flat-square&labelColor=17191F)
 ![Offline](https://img.shields.io/badge/Offline--first-100%25-B59A79?style=flat-square&labelColor=17191F)
@@ -32,16 +32,18 @@ A versão oficial mais recente está disponível na aba **[Releases](https://git
 | **Windows (x64)** | `Monogatari-Setup.exe` | Instalador NSIS em PT-BR (`currentUser`), com atualização automática |
 | **Android** | `Monogatari-Android.apk` | APK assinado offline-first, barra inferior acima do teclado e atualização automática |
 
-### Verificação de Segurança (`v0.1.14`)
+### Verificação de Segurança (`v0.1.15`)
 
 Todos os instaladores oficiais podem ser conferidos pelo **SHA-256** e no **VirusTotal**:
 
 | Plataforma | SHA-256 | VirusTotal |
 | :--- | :--- | :--- |
-| **Android (.apk)** | `94eec78d58f54ac3a6148fb15cc887013db4569bb7f477d52a0f3fe41bbe019a` | [Ver relatório](https://www.virustotal.com/gui/file/94eec78d58f54ac3a6148fb15cc887013db4569bb7f477d52a0f3fe41bbe019a/detection) |
-| **Windows (.exe)** | `ba9c0d618bde922437b0c4044a31957c3e6cfa291d21eb615ce84eead4fd472d` | [Consultar hash](https://www.virustotal.com/gui/file/ba9c0d618bde922437b0c4044a31957c3e6cfa291d21eb615ce84eead4fd472d/detection) |
+| **Android (`.apk`)** | `07fb0d2dc7b221980e770f705f4657427326f816bf8800043df1ae4870f321b5` | [Consultar hash](https://www.virustotal.com/gui/file/07fb0d2dc7b221980e770f705f4657427326f816bf8800043df1ae4870f321b5/detection) |
+| **Windows (`.exe`)** | `e78e7c9e4cd144325cbfd671793dbc506dd9c6a6321baf69488bf250efac7109` | [Consultar hash](https://www.virustotal.com/gui/file/e78e7c9e4cd144325cbfd671793dbc506dd9c6a6321baf69488bf250efac7109/detection) |
 
-> **Nota sobre Android:** por usar atualização automática fora da Google Play (`REQUEST_INSTALL_PACKAGES`) com assinatura própria, o Play Protect pode exibir aviso preventivo até a conclusão da análise de falso positivo enviada ao Google.
+> **Nota de transparência (Windows):** por ser um instalador Tauri/NSIS ainda **sem assinatura digital (Code Signing)**, o Windows Defender pode exibir um falso positivo isolado de heurística de *Machine Learning* (**1/60 — Trojan:Win32/Wacatac.B!ml**), enquanto os demais antivírus aprovam o arquivo. A submissão de falso positivo já foi enviada à Microsoft e, a partir da **0.1.15**, o atualizador Windows também passou a usar HTTP nativo em Rust (sem curl.exe).
+>
+> **Nota de transparência (Android):** por usar atualização automática fora da Google Play (`REQUEST_INSTALL_PACKAGES`) com assinatura própria, o Play Protect pode exibir aviso preventivo até a conclusão da análise enviada ao Google.
 
 ---
 
