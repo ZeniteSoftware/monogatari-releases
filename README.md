@@ -39,9 +39,9 @@ Todos os instaladores oficiais podem ser conferidos pelo **SHA-256** e no **Viru
 | Plataforma | SHA-256 | VirusTotal |
 | :--- | :--- | :--- |
 | **Android (`.apk`)** | `07fb0d2dc7b221980e770f705f4657427326f816bf8800043df1ae4870f321b5` | [Consultar hash](https://www.virustotal.com/gui/file/07fb0d2dc7b221980e770f705f4657427326f816bf8800043df1ae4870f321b5/detection) |
-| **Windows (`.exe`)** | `e78e7c9e4cd144325cbfd671793dbc506dd9c6a6321baf69488bf250efac7109` | [Consultar hash](https://www.virustotal.com/gui/file/e78e7c9e4cd144325cbfd671793dbc506dd9c6a6321baf69488bf250efac7109/detection) |
+| **Windows (`.exe`)** | `e78e7c9e4cd144325cbfd671793dbc506dd9c6a6321baf69488bf250efac7109` | [Ver relatório (61/62 limpos)](https://www.virustotal.com/gui/file/e78e7c9e4cd144325cbfd671793dbc506dd9c6a6321baf69488bf250efac7109/detection) |
 
-> **Nota de transparência (Windows):** por ser um instalador Tauri/NSIS ainda **sem assinatura digital (Code Signing)**, o Windows Defender pode exibir um falso positivo isolado de heurística de *Machine Learning* (**1/60 — Trojan:Win32/Wacatac.B!ml**), enquanto os demais antivírus aprovam o arquivo. A submissão de falso positivo já foi enviada à Microsoft e, a partir da **0.1.15**, o atualizador Windows também passou a usar HTTP nativo em Rust (sem curl.exe).
+> **Nota de transparência (Windows):** após migrar para HTTP nativo em Rust na **0.1.15**, o **Microsoft Defender passou a aprovar o arquivo (limpo)**. Por ser um instalador Tauri/NSIS ainda **sem assinatura digital (Code Signing)**, apenas um alerta genérico de *Machine Learning* pode aparecer (**1/62 — Sophos: Generic ML PUA**).
 >
 > **Nota de transparência (Android):** por usar atualização automática fora da Google Play (`REQUEST_INSTALL_PACKAGES`) com assinatura própria, o Play Protect pode exibir aviso preventivo até a conclusão da análise enviada ao Google.
 
