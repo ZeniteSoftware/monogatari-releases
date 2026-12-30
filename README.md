@@ -32,6 +32,17 @@ A versão oficial mais recente está disponível na aba **[Releases](https://git
 | **Windows (x64)** | `Monogatari-Setup.exe` | Instalador NSIS em PT-BR (`currentUser`), com atualização automática |
 | **Android** | `Monogatari-Android.apk` | APK assinado offline-first, barra inferior acima do teclado e atualização automática |
 
+### Verificação de Segurança (`v0.1.14`)
+
+Todos os instaladores oficiais podem ser conferidos pelo **SHA-256** e no **VirusTotal**:
+
+| Plataforma | SHA-256 | VirusTotal |
+| :--- | :--- | :--- |
+| **Android (.apk)** | `94eec78d58f54ac3a6148fb15cc887013db4569bb7f477d52a0f3fe41bbe019a` | [Ver relatório](https://www.virustotal.com/gui/file/94eec78d58f54ac3a6148fb15cc887013db4569bb7f477d52a0f3fe41bbe019a/detection) |
+| **Windows (.exe)** | `ba9c0d618bde922437b0c4044a31957c3e6cfa291d21eb615ce84eead4fd472d` | [Consultar hash](https://www.virustotal.com/gui/file/ba9c0d618bde922437b0c4044a31957c3e6cfa291d21eb615ce84eead4fd472d/detection) |
+
+> **Nota sobre Android:** por usar atualização automática fora da Google Play (`REQUEST_INSTALL_PACKAGES`) com assinatura própria, o Play Protect pode exibir aviso preventivo até a conclusão da análise de falso positivo enviada ao Google.
+
 ---
 
 ## Visual do App
