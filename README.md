@@ -8,7 +8,7 @@
 
 *“Um espaço onde histórias ganham vida.”*
 
-![Versão](https://img.shields.io/badge/versão-0.1.22-B59A79?style=flat-square&labelColor=17191F)
+![Versão](https://img.shields.io/badge/versão-0.2.0-B59A79?style=flat-square&labelColor=17191F)
 ![Windows](https://img.shields.io/badge/Windows-.exe_(NSIS)-8296A9?style=flat-square&labelColor=17191F)
 ![Android](https://img.shields.io/badge/Android-.apk-8296A9?style=flat-square&labelColor=17191F)
 ![Offline](https://img.shields.io/badge/Offline--first-100%25-B59A79?style=flat-square&labelColor=17191F)
@@ -32,14 +32,14 @@ A versão oficial mais recente está disponível na aba **[Releases](https://git
 | **Windows (x64)** | `Monogatari-Setup.exe` | Instalador NSIS em PT-BR (`currentUser`), com atualização automática |
 | **Android** | `Monogatari-Android.apk` | APK assinado offline-first, barra inferior acima do teclado e atualização automática |
 
-### Verificação de Segurança (`v0.1.22`)
+### Verificação de Segurança (`v0.2.0`)
 
 Todos os instaladores oficiais podem ser conferidos pelo **SHA-256** e no **VirusTotal**:
 
 | Plataforma | SHA-256 | Relatórios |
 | :--- | :--- | :--- |
-| **Android (`.apk`)** | `9a8d7de68a83e5100ca67dc1757d0ffb3bfac740702b1eef3cc2ab21207cd07d` | [VirusTotal](https://www.virustotal.com/gui/file/9a8d7de68a83e5100ca67dc1757d0ffb3bfac740702b1eef3cc2ab21207cd07d/detection) |
-| **Windows (`.exe`)** | `efa8f77bef3e9a3734e5ab3357a53ecf0d5280376d59500dd656398e84b38c8e` | [VirusTotal](https://www.virustotal.com/gui/file/efa8f77bef3e9a3734e5ab3357a53ecf0d5280376d59500dd656398e84b38c8e/detection) |
+| **Android (`.apk`)** | `37e8aa503413ecf0b90e7bdc8659980aec5b2fc4161cf3600d5eecaf094fd2d1` | [VirusTotal](https://www.virustotal.com/gui/file/37e8aa503413ecf0b90e7bdc8659980aec5b2fc4161cf3600d5eecaf094fd2d1/detection) |
+| **Windows (`.exe`)** | `c1e6e3323a0333d6bd2e1054c95a5e7d69c3a928e20babd46ce77512f8bc2e94` | [VirusTotal](https://www.virustotal.com/gui/file/c1e6e3323a0333d6bd2e1054c95a5e7d69c3a928e20babd46ce77512f8bc2e94/detection) |
 
 > **Nota de transparência (Windows):** após migrar para HTTP nativo em Rust na 0.1.15, o **Microsoft Defender passou a aprovar o arquivo**. Por ser um instalador Tauri/NSIS ainda **sem assinatura digital (Code Signing)**, algum motor de heurística de *Machine Learning* pode exibir alerta genérico isolado.
 >
